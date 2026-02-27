@@ -1,0 +1,61 @@
+LICENSE — ISAAC FENYI ARTHUR PORTFOLIO
+=======================================
+
+Project:   Isaac Fenyi Arthur — Personal Portfolio Website
+Brand:     Xentage360 / Xentech
+Owner:     Isaac Fenyi Arthur
+Location:  Accra, Ghana
+Date:      2025
+
+---
+
+OWNERSHIP & COMMERCIAL RIGHTS
+------------------------------
+
+This code was generated and customized exclusively for Isaac Fenyi Arthur
+based on personal information, brand identity, CV content, and strategic
+vision provided directly by the owner.
+
+As the commissioned recipient and content owner, Isaac Fenyi Arthur holds:
+
+  ✅ Full ownership of this codebase
+  ✅ Full commercial rights — use for paying clients, business purposes, income generation
+  ✅ Right to modify, extend, rebrand, or repurpose any part of the code
+  ✅ Right to deploy on any domain or platform
+  ✅ Right to resell completed projects built using this as a foundation
+  ✅ Right to use as a template base for Xentage360 / Xentech client projects
+  ✅ Right to convert and redistribute as a WordPress theme or web product
+  ✅ No attribution required to the original generation tool or AI assistant
+
+---
+
+THIRD-PARTY ASSETS
+------------------
+
+The following third-party resources are loaded via CDN and are subject to 
+their own licenses (all free for commercial use under their respective terms):
+
+  Google Fonts:
+    - Orbitron       — SIL Open Font License 1.1 (free, commercial OK)
+    - Share Tech Mono — SIL Open Font License 1.1 (free, commercial OK)
+    - Rajdhani        — SIL Open Font License 1.1 (free, commercial OK)
+    License: https://scripts.sil.org/OFL
+
+  HTML5 Canvas API — Part of browser standard, no license required.
+  Pure CSS / Vanilla JavaScript — No third-party frameworks used.
+
+---
+
+NO RESTRICTIONS
+---------------
+
+There are no royalties, attribution requirements, usage restrictions, 
+expiry dates, or licensing fees associated with this codebase.
+
+Isaac Fenyi Arthur may use, modify, deploy, and monetize this code
+freely and indefinitely for any lawful commercial or personal purpose.
+
+---
+
+© 2025 Isaac Fenyi Arthur — All Rights Reserved
+Xentage360 / Xentech — Accra, Ghana

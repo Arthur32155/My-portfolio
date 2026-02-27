@@ -1,0 +1,44 @@
+ /*
+ * Isaac Fenyi Arthur — Portfolio Stylesheet
+ * Brand: Xentage360 / Xentech
+ * 
+ * NOTE: All styles are currently embedded in index.html for portability.
+ * This file is a reference copy. To use externally:
+ * 1. Remove the <style> block from index.html
+ * 2. Add: <link rel="stylesheet" href="assets/css/custom.css">
+ * 3. Paste all CSS content here
+ *
+ * CSS Variables (customize these to rebrand):
+ */
+
+:root {thwis isaac arthur and i love to make you 
+  /* ── BRAND COLORS ── */
+  --cyan:   #00f5ff;   /* Primary neon — main accent */
+  --gold:   #ffd700;   /* Gold — vision / brand sections */
+  --blue:   #4d9fff;   /* Blue — gradients, secondary */
+  --green:  #00ff88;   /* Green — success states, trading rules */
+  --purple: #b060ff;   /* Purple — trading / personal dev */
+  --red:    #ff4466;   /* Red — warnings / alerts */
+
+  /* ── BACKGROUNDS ── */
+  --bg:     #020810;   /* Main dark background */
+  --card:   rgba(5, 18, 35, 0.88);  /* Glass card background */
+
+  /* ── BORDERS ── */
+  --border: rgba(0, 245, 255, 0.25); /* Default card border */
+
+  /* ── TEXT ── */
+  --text:   #e8f4ff;   /* Primary text */
+  --text2:  #7ab8d4;   /* Secondary / descriptive text */
+  --text3:  #3a6a85;   /* Muted / label text */
+}
+
+/*
+ * To change the entire color theme to a different style, just update the
+ * variables above. For example, for a gold-dominant theme:
+ *
+ * --cyan: #ffd700;   (make gold the primary)
+ * --gold: #00f5ff;   (make cyan the secondary)
+ *
+ * Everything cascades automatically.
+ */
